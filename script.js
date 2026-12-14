@@ -5,8 +5,8 @@ function toggleMode() {
   const img = document.querySelector("#profile img")
 
   if (html.classList.contains("light")) {
-    img.setAttribute("src", "./assets/avatar-perfi-jão.jpg")
+    img.setAttribute("src", "./assets/Captura de tela 2026-12-14 081025.png")
   } else {
-    img.setAttribute("src", "./assets/Screenshot_20260612-192558.png")
+    img.setAttribute("src", "./assets/Captura de tela 2026-12-14 081025.png")
   }
 }
