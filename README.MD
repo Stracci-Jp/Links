@@ -20,7 +20,7 @@ O projeto permite acessar meus perfis em diferentes plataformas por meio de uma 
 - **Google Fonts (Inter):** tipografia.
 - **Ionicons:** ícones das redes sociais.
 
-## 🚀 Como executar
+## 🚀 Como executar localmente 
 
 1. Clone este repositório:
 
