@@ -9,7 +9,6 @@ O projeto permite acessar meus perfis em diferentes plataformas por meio de uma 
 - Apresentação de perfil com foto e nome de usuário.
 - Links para redes sociais e outros perfis.
 - Alternância entre modo claro e escuro.
-- Troca automática da imagem de perfil conforme o tema selecionado.
 - Layout responsivo.
 - Efeitos visuais e interações nos elementos da página.
 
