@@ -4,7 +4,7 @@ Uma página pessoal desenvolvida para reunir meus principais links e redes socia
 
 O projeto permite acessar meus perfis em diferentes plataformas por meio de uma interface simples, organizada e responsiva, com opção de alternar entre os temas claro e escuro.
 
-## ✨ Funcionalidades
+## ✨ Funcionalidades:
 
 - Apresentação de perfil com foto e nome de usuário.
 - Links para redes sociais e outros perfis.
